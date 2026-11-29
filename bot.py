@@ -3,9 +3,9 @@ import logging
 import telebot
 from telebot import apihelper, types
 
-BOT_TOKEN = "1780243761:LKUmLwwjHjHTGmzBiXqK61rfD6zQD4uLXgV"
-CUSTOM_API_URL = "https://api.wiftgram.ru"
-ADMIN_ID = 1780243752
+BOT_TOKEN = "1780248658:1qy2zX0WOr_9wfJHzBYxENLSCXvd2y0VNzC"
+CUSTOM_API_URL = "177-3-221-204.sslip.io"
+ADMIN_ID = 1780248656
 WEBAPP_URL = "https://artemfilippov36kvt-del.github.io/Stars-game/"
 
 MIN_DEPOSIT = 500
