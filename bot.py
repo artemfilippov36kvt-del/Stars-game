@@ -4,7 +4,7 @@ import telebot
 from telebot import apihelper, types
 
 BOT_TOKEN = "1780248658:1qy2zX0WOr_9wfJHzBYxENLSCXvd2y0VNzC"
-CUSTOM_API_URL = "177-3-221-204.sslip.io"
+CUSTOM_API_URL = "https://sslip.io"
 ADMIN_ID = 1780248656
 WEBAPP_URL = "https://artemfilippov36kvt-del.github.io/Stars-game/"
 
